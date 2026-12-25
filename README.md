@@ -6,7 +6,9 @@ Ten short lessons about Kotlin coroutines that you can read, run and watch. The 
 
 ## Screenshots
 
-<!-- shots -->
+| Lessons | async and await | Dispatchers |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/lessons.png" width="220" alt="Lessons"> | <img src="docs/screenshots/async.png" width="220" alt="async and await"> | <img src="docs/screenshots/dispatchers.png" width="220" alt="Dispatchers"> |
 
 ## Lessons
 
